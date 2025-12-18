@@ -1,0 +1,6 @@
+encounter_id,acquity,disposition,arrival_to_triage_min,triage_to_provider_min,provider_to_imaging_min,imaging_turnaround_min,total_los_min
+1,ESI 3,Discharged,10,40,30,60,260
+2,ESI 2,Admitted,10,45,60,120,365
+3,ESI 4,Discharged,10,30,NULL,NULL,160
+4,ESI 3,Admitted,10,80,30,150,465
+5,ESI 5,Discharged,10,20,NULL,NULL,90
